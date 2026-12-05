@@ -1,0 +1,128 @@
+<h2>考试信息</h2>
+<ul>
+<li><strong>12/15（二）12:30–15:30，LTC（Rm 211）</strong>，占总评 55%，缺考直接 fail（ARO 时间表；L25 最后几页也写了同一时间地点）</li>
+<li>范围：<strong>L1 到 L24（含）</strong>，期中考过的也考；L25（Robotics 和总结）不考（L25 slides「Some Info about the Final Exam」）。所以 <strong>L21–L24 四讲应用课在范围内</strong></li>
+<li><strong>L21–L24（AI 应用）一共只占 8 分</strong>（教授课上说，11/29 用户转述）：只记每个方法解决什么问题和核心思路，加上 IoU 这类小计算，不要多花时间</li>
+<li>题型：和期中类似（同一页 slides）</li>
+<li>12/3 教授邮件回复：确认<strong>只考 L1–L24，L25 不考</strong>；<strong>复习题</strong>两天内（12/5 前）在 Canvas 发，还没发</li>
+<li>闭卷闭笔记（L1 slides）。计算器没说，期中可以带</li>
+</ul>
+<h2>哪几天学</h2>
+<p>计划里这门课一共 <strong>15 小时</strong>。小时数是估的，没做完的挪到 12/7 晚上补。</p>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>做什么</th>
+<th>量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12/5（六）</td>
+<td>COMP3211 A3 导 PDF</td>
+<td>1 h</td>
+</tr>
+<tr>
+<td>12/6（日）</td>
+<td>A3 提交</td>
+<td>截止 23:59</td>
+</tr>
+<tr>
+<td>12/13（日）</td>
+<td>COMP3211 · zas</td>
+<td>6.5 h</td>
+</tr>
+<tr>
+<td>12/14（一）</td>
+<td>COMP3211 · zas</td>
+<td>6 h</td>
+</tr>
+<tr>
+<td>12/15（二）</td>
+<td>COMP3211</td>
+<td>1.5 h</td>
+</tr>
+<tr>
+<td>12/15（二）</td>
+<td>Final 12:30–15:30 LTC</td>
+<td>考试</td>
+</tr>
+</tbody>
+</table>
+<h2>章节和内容</h2>
+<h3>没学（4）</h3>
+<ul>
+<li><strong>L21 AI Applications I (Semantic Segmentation)</strong>（68 页）：semantic segmentation、sliding window、fully-convolutional、unpooling 与 transpose convolution、skip connection/dilated conv/ASPP、instance segmentation (Mask-RCNN)。<strong>手算</strong>：transpose convolution 1D 例子</li>
+<li><strong>L22 Visual Object Detection</strong>（71 页）：2D object detection、selective search、R-CNN、Fast R-CNN、Faster-RCNN 与 RPN、YOLO、CenterNet、DETR</li>
+<li><strong>L23 AI Applications III (Self-Supervised Representation Learning)</strong>（61 页）：self-supervised learning 动机、pretext tasks(rotation/jigsaw/inpainting/coloring)、contrastive learning、SimCLR、vision-language contrastive</li>
+<li><strong>L24 AI Applications IV: Vision-Language Pretraining &amp; Open World</strong>（64 页）：open world 问题(dataset bias、novel categories)、cross-modal contrastive、CLIP、open world detection、open world segmentation</li>
+</ul>
+<h3>看过，没做题（11）</h3>
+<ul>
+<li><strong>L10 Markov Decision Process I</strong>：MDP：状态、动作、转移概率、奖励、折扣；Policy、utility、value；Policy evaluation（迭代算法） <a href="#/a/COMP3211-n-l10">讲义提纲</a></li>
+<li><strong>L11 Markov Decision Process II</strong>：Value iteration 复习：Car Racing、Grid World；V*、Q* 等最优量；Policy iteration，与 value iteration 比较 <a href="#/a/COMP3211-n-l11">讲义提纲</a></li>
+<li><strong>L12 Reinforcement Learning I</strong>：T、R 未知 ⇒ RL；offline planning vs online；Model-based：计数估计 T̂、R̂，再解 MDP；Direct evaluation：每次访问记样本取平均；为什么慢 <a href="#/a/COMP3211-n-l12">讲义提纲</a></li>
+<li><strong>L13 Reinforcement Learning II</strong>（36 页）：model-free RL、TD value learning、Q-value iteration、TD Q-learning、approximate Q-learning、Q-network 与 Atari。<strong>手算</strong>：Q-value iteration 与 TD Q-learning 更新、linear value function 近似</li>
+<li><strong>L14 Games I</strong>（44 页）：game 类型、two-player zero-sum game、adversarial game tree、minimax、evaluation function、depth-limited search。<strong>手算</strong>：minimax 树求值、cut-off search 用 evaluation function</li>
+<li><strong>L15 Games II</strong>（49 页）：minimax policy、alpha-beta pruning、pruning 性质、stochastic game、expectiminimax。<strong>手算</strong>：alpha-beta 剪枝过程(Quiz)、expectiminimax 期望效用</li>
+<li><strong>L16 Probabilistic Reasoning I: Uncertainty</strong>（58 页）：random variable、joint/marginal/conditional distribution、normalizing trick、product/chain rule、Bayes' rule。<strong>手算</strong>：marginal/conditional 分布(Quiz)、Bayes' rule 计算、Ghostbusters</li>
+<li><strong>L17 Probabilistic Reasoning II: Bayes' Nets</strong>（61 页）：independence、conditional independence、Bayes' net 表示、BN 中的联合概率、Bayes' net inference。<strong>手算</strong>：由 CPT 计算联合概率(Traffic、Alarm network)、独立性判断</li>
+<li><strong>L18 Probabilistic Reasoning III: Inference</strong>（46 页）：inference by enumeration、variable elimination、factor join 与 elimination、evidence、elimination order。<strong>手算</strong>：variable elimination 逐步 join/eliminate(Traffic domain)</li>
+<li><strong>L19 Probabilistic Reasoning IV: Naïve Bayes</strong>（53 页）：model-based classification、Naïve Bayes 模型、spam filter 与 digit recognition、parameter estimation、maximum likelihood。<strong>手算</strong>：Naïve Bayes 分类(spam filter)、maximum likelihood 参数估计</li>
+<li><strong>L20 Logic</strong>（48 页）：propositional logic 语法与语义、logical equivalence、knowledge base 与 entailment、model checking、first-order logic、自然语言转 FOL。<strong>手算</strong>：真值表/等价化简、model checking、自然语言转 FOL</li>
+</ul>
+<h3>考过（9）</h3>
+<ul>
+<li><strong>L1 Introduction to AI</strong>：AI 的定义与发展史；应用：视觉、NLP、视觉-语言、机器人；课程结构：ML → 搜索 → MDP/RL → 概率推理 → 逻辑 → 应用 <a href="#/a/COMP3211-n-l1">讲义提纲</a></li>
+<li><strong>L2 Linear Regression &amp; Classification</strong>：三要素：hypothesis class / loss function / 优化算法；线性回归：squared loss，梯度，gradient descent；线性分类：score、margin <a href="#/a/COMP3211-n-l2">讲义提纲</a></li>
+<li><strong>L3 Linear Classifier for Image Classification</strong>：图像分类的难点和流程；Nearest Neighbor、K-NN；多类线性分类器（加 bias 项），4 像素图像示例 <a href="#/a/COMP3211-n-l3">讲义提纲</a></li>
+<li><strong>L4 Neural Network</strong>：非线性 predictor → 神经网络（隐藏层 + 激活函数）；深层网络与 depth 的作用；2 层网络的训练实现 <a href="#/a/COMP3211-n-l4">讲义提纲</a></li>
+<li><strong>L5 Unsupervised Learning, Generalization, Cross-validation</strong>：聚类：K-means 目标函数，交替最小化；SGD、mini-batch SGD；Overfitting，generalization <a href="#/a/COMP3211-n-l5">讲义提纲</a></li>
+<li><strong>L6 Uninformed Search</strong>：搜索问题的定义：状态、动作、代价、目标；Tree search 通用框架；DFS、BFS、Iterative Deepening <a href="#/a/COMP3211-n-l6">讲义提纲</a></li>
+<li><strong>L7 Informed Search</strong>：Greedy search（只看 h）；A*：f = g + h；Admissible heuristic → A* tree search 最优 <a href="#/a/COMP3211-n-l7">讲义提纲</a></li>
+<li><strong>L8 Constraint Satisfaction Problems</strong>：CSP：变量、值域、约束（map coloring、cryptarithmetic）；Backtracking search；变量 / 值排序：MRV、LCV <a href="#/a/COMP3211-n-l8">讲义提纲</a></li>
+<li><strong>L9 Local Search</strong>：Local search 思路；Hill climbing，局部最优；Simulated annealing <a href="#/a/COMP3211-n-l9">讲义提纲</a></li>
+</ul>
+<h3>不考（1）</h3>
+<ul>
+<li><strong>L25 AI Applications in Robotics</strong>（64 页）：SLAM 与 visual odometry、VSLAM(pose estimation、bundle adjustment、loop closure)、Pose-Net/DeepVO/SfM-Learner、课程总结</li>
+</ul>
+<p>公式、题型模板和易错点在 <a href="#/a/COMP3211-final">期末提纲</a>（部分内容写得早，以上表的范围为准）。</p>
+<h2>题源和题量</h2>
+<p>不算往年卷站的卷子，本地一共约 <strong>27 题</strong>。题数是按题面里的大题编号数的，选择题每道算一题，tutorial 和 slides 按例题数；重复的文件不重复计。路径相对课程档案根目录。</p>
+<h3>新内容（约 25 题）</h3>
+<ul>
+<li><strong>T6 3x3 Grid World solution</strong>：1 题 · 答案有 · <code>COMP3211/files/tutorial/T6/COMP321_T6_33World_solution.pdf</code></li>
+<li><strong>T6 slides (VI / PI code samples)</strong>：2 题 · 答案有 · <code>COMP3211/files/tutorial/tutorial6_2026.pptx</code></li>
+<li><strong>T7 slides (Q-learning, minimax)</strong>：7 题 · 答案有 · <code>COMP3211/files/tutorial/T7/tutorial7_2026_revised.pptx</code></li>
+<li><strong>T8 Bayes nets</strong>：5 题 · 答案有 · <code>COMP3211/files/tutorial/T8/tutorial8.pdf</code></li>
+<li><strong>T9 Naive Bayes</strong>：2 题 · 答案有 · <code>COMP3211/files/tutorial/T9/tutorial9.pdf</code></li>
+<li><strong>T10 Logic + A3 walkthrough</strong>：5 题（16 小问） · 答案有 · <code>COMP3211/files/tutorial/tutorial10.pdf</code></li>
+<li><strong>A3 (MDP, RL, Games, probability)</strong>：3 题（12 小问） · 答案没有 · <code>COMP3211/files/assignment_3.zip</code></li>
+</ul>
+<h3>考过的部分（约 2 题）</h3>
+<ul>
+<li><strong>Midterm sample questions</strong>：2 题（3 小问） · 答案有 · <code>COMP3211/files/unfiled/Midterm_Sample_Questions.pdf</code></li>
+<li><strong>A2 official solution (search, CSP, GA)</strong>：4 题（11 小问），和别的文件重复 · 答案有 · <code>COMP3211/files/unfiled/assignment2_solution.zip</code></li>
+</ul>
+<h2>往年卷</h2>
+<p>往年卷站（petergao.cc/ustpastpaper）上这门课列了 10 份，本地有 10 份，在 <code>COMP3211/pastpaper/</code>。出卷人和范围每年不同，做之前先对一下上面的章节表。题数和有没有答案是按提取出的文字判断的。</p>
+<ul>
+<li><strong>2020 Fall final</strong>：11 页 · 9 大题 · 答案有 · <code>COMP3211/pastpaper/(COMP3211)[2020](f)final~….pdf</code></li>
+<li><strong>2020 Fall final</strong>：6 页 · 9 大题 · 答案没有 · <code>COMP3211/pastpaper/(COMP3211)[2020](f)final~….pdf</code></li>
+<li><strong>2019 Fall final</strong>：7 页 · 12 大题 · 答案没有 · <code>COMP3211/pastpaper/(COMP3211)[2019](f)final~….pdf</code></li>
+<li><strong>2019 Fall final</strong>：12 页 · 12 大题 · 答案有 · <code>COMP3211/pastpaper/(COMP3211)[2019](f)final~….pdf</code></li>
+<li><strong>2018 Fall final</strong>：13 页 · 10 大题 · 答案没有 · <code>COMP3211/pastpaper/(COMP3211)[2018](f)final~….pdf</code></li>
+<li><strong>2018 Fall final</strong>：10 页 · 10 大题 · 答案有 · <code>COMP3211/pastpaper/(COMP3211)[2018](f)final~….pdf</code></li>
+<li><strong>2025 Spring midterm</strong>：25 页 · 8 大题 · 答案有 · <code>COMP3211/pastpaper/(COMP3211)[2025](s)midterm~….pdf</code></li>
+<li><strong>2023 Spring midterm</strong>：13 页 · 10 大题 · 答案有 · <code>COMP3211/pastpaper/(COMP3211)[2023](s)midterm~….pdf</code></li>
+<li><strong>2020 Fall midterm</strong>：7 页 · 9 大题 · 答案没有 · <code>COMP3211/pastpaper/(COMP3211)[2020](f)midterm~….pdf</code></li>
+<li><strong>2020 Fall midterm</strong>：11 页 · 9 大题 · 答案有 · <code>COMP3211/pastpaper/(COMP3211)[2020](f)midterm~….pdf</code></li>
+</ul>
+<h2>怎么用</h2>
+<ul>
+<li>L10–L20 已看完，先做 A3（12/6 交）和 Tutorial 6–9。</li>
+<li>教授说会发复习题，发了以它为准。往年卷站有 2018–2020 三年的 final（各有带答案的版本）和三份期中，注意 2019 那份是开卷线上考。</li>
+<li>L21–L24 是概念课，没有计算题样例（只有 L21 的 transpose convolution 一例），按 slides 的小标题记方法名和各自解决的问题。</li>
+</ul>

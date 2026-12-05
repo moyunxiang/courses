@@ -1,0 +1,89 @@
+<h2>考试信息</h2>
+<ul>
+<li><strong>12/7（一）12:30–15:30，LTC（Rm 211）</strong>，占总评 60%，缺考直接 fail（ARO 时间表、syllabus）</li>
+<li>范围：<strong>第一节课到 naive Bayes 那一讲（含）</strong>，也就是 <code>1-intro</code> 到 <code>9-bayes</code>；<code>9-em</code>、<code>9-dt</code> 不考（11/27 教授邮件）</li>
+<li><strong>闭卷闭笔记，不能带任何参考资料；没有编程题</strong>（11/27 教授邮件、12/3 TA 公告「COMP 4211 final arrangement」）</li>
+<li><strong>要带计算器，但不能是可编程的</strong>；平板（iPad）、手机、智能手表都不能带（12/3 TA 公告、12/3 教授邮件回复）</li>
+<li>没说的：详细题型。三次 quiz 都没有编程题</li>
+<li>同一天 16:30 还要考 COMP4212，中间只隔 1 小时</li>
+</ul>
+<h2>哪几天学</h2>
+<p>计划里这门课一共 <strong>3.5 小时</strong>。小时数是估的，没做完的挪到 12/7 晚上补。</p>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>做什么</th>
+<th>量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11/30（一）</td>
+<td>编程作业 提交</td>
+<td>截止 23:59</td>
+</tr>
+<tr>
+<td>12/6（日）</td>
+<td>COMP4211</td>
+<td>3.5 h</td>
+</tr>
+<tr>
+<td>12/7（一）</td>
+<td>Final 12:30–15:30 LTC</td>
+<td>考试</td>
+</tr>
+</tbody>
+</table>
+<h2>章节和内容</h2>
+<h3>没学（1）</h3>
+<ul>
+<li><strong>9-bayes Naive Bayes Bayesian Classification</strong>（24 页）：conditional probability、Bayes rule、Bayes 预测、independence 与 conditional independence、Naive Bayes classifier。<strong>手算</strong>：Bayes rule(Medical Diagnosis)、Naive Bayes 分类(含 smoothing)</li>
+</ul>
+<h3>考过（17）</h3>
+<ul>
+<li><strong>1 Introduction</strong>：ML 是什么，和深度学习的关系；例子：鱼分类流程（预处理 → 特征提取 → 分类器）；三种范式：supervised / unsupervised / reinforcement <a href="#/a/COMP4211-n-1">讲义提纲</a></li>
+<li><strong>2 Linear Regression &amp; Classification</strong>：Hypothesis class、loss、优化；线性回归：squared loss，梯度下降；线性分类：score、margin、zero-one loss <a href="#/a/COMP4211-n-2">讲义提纲</a></li>
+<li><strong>3 Model Selection</strong>：Training error vs testing error；Overfitting，bias-variance tradeoff；Hold-out validation <a href="#/a/COMP4211-n-3">讲义提纲</a></li>
+<li><strong>4.1 Neural Networks: Introduction</strong>：生物神经元 → 人工神经网络；结构：单元、权重；Feedforward vs feedback <a href="#/a/COMP4211-n-4-1">讲义提纲</a></li>
+<li><strong>4.2 Perceptron</strong>：模型：加权和 + 阈值；能表示 AND / OR / NOT，不能表示 XOR（线性可分）；Perceptron 学习规则与权重更新 <a href="#/a/COMP4211-n-4-2">讲义提纲</a></li>
+<li><strong>4.3 Adaline</strong>：线性单元 + squared error；误差曲面，梯度下降求权重；Learning rate schedule <a href="#/a/COMP4211-n-4-3">讲义提纲</a></li>
+<li><strong>4.4 Multi-layer Perceptron</strong>：多层网络解决 XOR；激活函数：sigmoid、RBF、ReLU；Universal approximation <a href="#/a/COMP4211-n-4-4">讲义提纲</a></li>
+<li><strong>4.5 Gradient Descent &amp; Back-Propagation</strong>：MLP 的梯度，单个 sigmoid 单元的推导；Backpropagation 权重更新；实践细节：速度、局部最小值 <a href="#/a/COMP4211-n-4-5">讲义提纲</a></li>
+<li><strong>4.6 Backpropagation on Computation Graphs</strong>：计算图上的 local gradient 与链式法则；Sigmoid 门的例子；反向梯度流的规律；分支处梯度相加 <a href="#/a/COMP4211-n-4-6">讲义提纲</a></li>
+<li><strong>5.1 CNN: Introduction</strong>：计算机视觉的应用：检测、人脸识别、自动驾驶、生物特征 <a href="#/a/COMP4211-n-5-1">讲义提纲</a></li>
+<li><strong>5.2 Image Processing Basics</strong>：连续 / 离散 / 2D 卷积；平滑（均值）滤波、锐化滤波；边缘检测 <a href="#/a/COMP4211-n-5-2">讲义提纲</a></li>
+<li><strong>5.3 Convolutional Neural Networks</strong>：Sparse connectivity、parameter sharing、感受野增大；卷积层（tensor 视角）与效率；Padding、pooling、stride <a href="#/a/COMP4211-n-5-3">讲义提纲</a></li>
+<li><strong>6 Recurrent Neural Networks</strong>：序列学习，simple RNN；BPTT，RNN 的计算图；梯度消失 / 爆炸；gradient clipping <a href="#/a/COMP4211-n-6">讲义提纲</a></li>
+<li><strong>7 Transformers</strong>：Encoder–decoder 结构；attention 的动机（对比 RNN 逐个处理 token）；Self-attention：简化版 → 真正的 attention head（query / key / value，相似度加权求和）；Multi-head attention</li>
+<li><strong>8.1 Clustering: k-means</strong>：聚类的用途；dissimilarity / similarity，二值属性的相似度；Partitioning 方法；k-means 算法与例子；Voronoi diagram</li>
+<li><strong>8.2 Principal Component Analysis</strong>：无监督特征提取，预处理的必要性；PCA：最佳方向 = 协方差矩阵的特征向量，第 n 好的方向是第 n 个特征向量；数据预处理；PCA 不是 scale-invariant</li>
+<li><strong>8.3 GAN Generative Adversarial Networks (GAN)</strong>（7 页）：generative model、GAN 思想(generator 与 discriminator)、minimax game 目标函数、应用示例</li>
+</ul>
+<h3>不考（1）</h3>
+<ul>
+<li><strong>9-em、9-dt</strong>（各 20）：EM algorithm、decision trees</li>
+</ul>
+<p>公式、题型模板和易错点在 <a href="#/a/COMP4211-final">期末提纲</a>（部分内容写得早，以上表的范围为准）。</p>
+<h2>题源和题量</h2>
+<p>不算往年卷站的卷子，本地一共约 <strong>17 题</strong>。题数是按题面里的大题编号数的，选择题每道算一题，tutorial 和 slides 按例题数；重复的文件不重复计。路径相对课程档案根目录。</p>
+<h3>考过的部分（约 17 题）</h3>
+<ul>
+<li><strong>Quiz 1 paper (with solutions inside)</strong>：6 题（23 小问） · 答案有 · <code>COMP4211/files/unfiled/COMP4211_Quiz1.pdf</code></li>
+<li><strong>Quiz 1 answer file</strong>：6 题（23 小问），和别的文件重复 · 答案有 · <code>COMP4211/files/unfiled/COMP4211_Quiz1_answer.pdf</code></li>
+<li><strong>Quiz 2 paper v1 (with solutions)</strong>：5 题（14 小问） · 答案有 · <code>COMP4211/files/unfiled/COMP4211_Quiz2-1.pdf</code></li>
+<li><strong>Quiz 2 paper v2 (questions only)</strong>：5 题（14 小问），和别的文件重复 · 答案没有 · <code>COMP4211/files/unfiled/COMP4211_Quiz2.pdf</code></li>
+<li><strong>Quiz 3 paper (with solutions)</strong>：4 题（12 小问） · 答案有 · <code>COMP4211/files/unfiled/COMP4211_quiz3.pdf</code></li>
+<li><strong>Quiz 2 official review questions</strong>：2 题 · 答案有 · <code>COMP4211/files/quiz2-rev.pdf</code></li>
+</ul>
+<h2>往年卷</h2>
+<p>往年卷站（petergao.cc/ustpastpaper）上这门课列了 1 份，本地有 1 份，在 <code>COMP4211/pastpaper/</code>。出卷人和范围每年不同，做之前先对一下上面的章节表。题数和有没有答案是按提取出的文字判断的。</p>
+<ul>
+<li><strong>2022 Spring midterm</strong>：4 页 · 5 大题 · 答案没有 · <code>COMP4211/pastpaper/(COMP4211)[2022](s)midterm~….pdf</code></li>
+</ul>
+<h2>怎么用</h2>
+<ul>
+<li>先看 <code>9-bayes</code>，再把三份 quiz 卷各重做一遍，quiz 的题型就是期末的题型参照。</li>
+<li>官方只给过 Quiz 2 的复习题（<code>files/quiz2-rev.pdf</code>）。往年卷站上只有一份 2022 春期中（5 题，没有答案），当补充。</li>
+<li>落后时先砍：<code>4-ann-comp</code> 之外的推导细节，保住每份 quiz 的计算题。</li>
+</ul>

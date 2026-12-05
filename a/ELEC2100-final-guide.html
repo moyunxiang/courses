@@ -1,0 +1,116 @@
+<h2>考试信息</h2>
+<ul>
+<li><strong>12/10（四）08:30–11:30（180 分钟），LG4 Multi-purpose Room（Lift 6）</strong>，占总评 40%；座位表 <strong>12/9（三）</strong> 在 Canvas 公布（11/30 公告「Final」）</li>
+<li>范围：<strong>Chapter 1–5 全部</strong>（11/30 公告）。两份往年 final 都是全学期累积，偏 FT、采样、DTFT、Laplace</li>
+<li><strong>闭卷闭笔记，不能带任何纸；不能用任何电子设备</strong>：计算器、iPad、手机、智能手表、AI 眼镜、耳塞都不行（11/30 公告）</li>
+<li>考场<strong>提供重要公式</strong>（Euler、卷积、CTFS、CTFT、DTFS、DTFT、DFT、Laplace 等）和 <strong>CT、DT、Laplace 三张表</strong>，所以不用背表，要练的是手算和查表（11/30 公告）</li>
+<li>答在卷子指定位置，<strong>写清重要步骤，没理由的答案不给分</strong>；不能拆页。提前 5 分钟到、带学生证，最后 15 分钟不能离场</li>
+</ul>
+<h2>哪几天学</h2>
+<p>计划里这门课一共 <strong>21 小时</strong>。小时数是估的，没做完的挪到 12/7 晚上补。</p>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>做什么</th>
+<th>量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11/30（一）</td>
+<td>ELEC2100</td>
+<td>9.5 h</td>
+</tr>
+<tr>
+<td>12/1（二）</td>
+<td>HW3 提交</td>
+<td>截止 23:59</td>
+</tr>
+<tr>
+<td>12/8（二）</td>
+<td>ELEC2100 · zrc</td>
+<td>6 h</td>
+</tr>
+<tr>
+<td>12/9（三）</td>
+<td>ELEC2100 · zrc</td>
+<td>5.5 h</td>
+</tr>
+<tr>
+<td>12/10（四）</td>
+<td>Final 08:30–11:30 LG4 Multi-purpose Room</td>
+<td>考试</td>
+</tr>
+</tbody>
+</table>
+<h2>章节和内容</h2>
+<h3>没学（9）</h3>
+<ul>
+<li><strong>Ch5.1 Chapter 5.1 Laplace Transform-Complex Frequency Domain Analysis of Continuous Signals and Systems</strong>（60 页）：Laplace 变换定义与 ROC、常见信号的变换、基本性质（卷积、微分、积分）、初值与终值定理。<strong>手算</strong>：求 Laplace 变换及 ROC、用初值/终值定理</li>
+<li><strong>Ch5.2 Chapter 5.2 Laplace Transform-Complex Frequency Domain Analysis of Continuous Signals and Systems</strong>（29 页）：inverse Laplace（部分分式：实极点、共轭复极点、重极点）、电路元件的 s 域模型、动态电路分析。<strong>手算</strong>：部分分式求反变换、s 域电路求响应</li>
+<li><strong>Ch5.3 Chapter 5.3 Laplace Transform-Complex Frequency Domain Analysis of Continuous Signals and Systems</strong>（38 页）：系统函数 H(s)（电路/微分方程、零极点）、互联系统、因果系统稳定性、LT 与 FT 的关系。<strong>手算</strong>：求 H(s) 与冲激响应、判断稳定性</li>
+<li><strong>Ch5 补充：ROC Chapter5_ROC (handwritten notes: ROC)</strong>（3 页）：ROC 的定义（绝对可积、只由 σ 决定、垂直带状）、右边信号 ROC 为右半平面及证明、收敛的必要条件</li>
+<li><strong>Ch5 补充：初值终值 Chapter5_Initial_Final (handwritten notes: Initial and Final Value Theorem)</strong>（2 页）：sF(s) 的物理意义、单边 Laplace 变换、f(0+) 与 f(0-)（跳变）、初值与终值定理的解释</li>
+<li><strong>Ch5 补充：damped oscillation Laplace Transform of the Damped Oscillation</strong>（4 页）：e^{-αt}cos(ω0 t)u(t) 与 e^{-αt}sin(ω0 t)u(t) 的 Laplace 变换、共轭复极点的部分分式。<strong>手算</strong>：含共轭复极点的有理式 inverse Laplace（部分分式）</li>
+<li><strong>Ch4.1 Chapter 4.1 Frequency domain analysis of LTI systems and DTFT</strong>（39 页）：系统函数 H(jω)（频率响应）、理想低通滤波器、AM-SC 调制与相干解调、FDM/TDM。<strong>手算</strong>：由频率响应求系统输出、调制解调的频谱计算</li>
+<li><strong>Ch4.2 Chapter 4.2 Frequency domain analysis of LTI systems and DTFT</strong>（38 页）：采样信号频谱、Sampling Theorem、信号重建（Sa 插值、ZOH、FOH）、Aliasing、DTFT 定义。<strong>手算</strong>：求 Nyquist 采样率、判断混叠</li>
+<li><strong>Ch4.3 Chapter 4.3 Frequency domain analysis of LTI systems and DTFT</strong>（45 页）：DTFS/DFS 及其性质（shift、symmetry、Parseval）、DTFT、DFT、傅里叶变换族对比、circular convolution。<strong>手算</strong>：求 DFT 值、circular convolution</li>
+</ul>
+<h3>考过（10）</h3>
+<ul>
+<li><strong>1.1 Signals &amp; Systems: Basics, Typical CT Signals</strong>：信号与系统的基本概念；信号的描述与分类：CT/DT、周期、能量 / 功率信号；典型连续信号：指数、正弦、复指数 <a href="#/a/ELEC2100-n-l1-1">讲义提纲</a></li>
+<li><strong>1.2 Unit Step, Unit Impulse, Signal Decomposition</strong>：单位阶跃 u(t)、单位冲激 δ(t) 及其性质（筛选性质）；信号分解：直流 / 交流、奇 / 偶分量、实部 / 虚部 <a href="#/a/ELEC2100-n-l1-2">讲义提纲</a></li>
+<li><strong>1.3 DT Signals, System Properties</strong>：典型离散信号与运算；系统性质：线性、时不变、因果、稳定、可逆、无记忆；LTI 系统的表示和分析方法 <a href="#/a/ELEC2100-n-l1-3">讲义提纲</a></li>
+<li><strong>2.1 LTI Time Domain: System Response</strong>：时域分析概述；微分方程（参考内容）；连续时间系统响应：零输入 / 零状态 <a href="#/a/ELEC2100-n-l2-1">讲义提纲</a></li>
+<li><strong>2.2 Continuous-Time Convolution</strong>：卷积积分 y = x * h；图解法：反转、平移、相乘、积分；卷积性质：交换、分配、结合，与 δ 卷积 <a href="#/a/ELEC2100-n-l2-2">讲义提纲</a></li>
+<li><strong>2.3 Discrete-Time: Impulse Response, Convolution</strong>：差分方程（参考内容）；单位冲激响应 h[n]；离散卷积和 <a href="#/a/ELEC2100-n-l2-3">讲义提纲</a></li>
+<li><strong>3.1 Frequency Domain: Orthogonal Decomposition</strong>：频域分析概述；信号的正交函数分解 <a href="#/a/ELEC2100-n-l3-1">讲义提纲</a></li>
+<li><strong>3.2 Fourier Series of Periodic Signals</strong>：三角形式 / 指数形式傅里叶级数；频谱：幅度谱、相位谱；对称性与傅里叶系数 <a href="#/a/ELEC2100-n-l3-2">讲义提纲</a></li>
+<li><strong>3.3 Fourier Transform</strong>：从傅里叶级数到傅里叶变换；典型非周期信号的傅里叶变换；傅里叶变换的基本性质（上） <a href="#/a/ELEC2100-n-l3-3">讲义提纲</a></li>
+<li><strong>3.4 Fourier Transform Properties, Periodic Signals</strong>：傅里叶变换的基本性质（下）：时移、频移、卷积、微分等；周期信号的傅里叶变换 <a href="#/a/ELEC2100-n-l3-4">讲义提纲</a></li>
+</ul>
+<p>公式、题型模板和易错点在 <a href="#/a/ELEC2100-final">期末提纲</a>（部分内容写得早，以上表的范围为准）。</p>
+<h2>题源和题量</h2>
+<p>不算往年卷站的卷子，本地一共约 <strong>185 题</strong>。题数是按题面里的大题编号数的，选择题每道算一题，tutorial 和 slides 按例题数；重复的文件不重复计。路径相对课程档案根目录。</p>
+<h3>新内容（约 51 题）</h3>
+<ul>
+<li><strong>HW3</strong>：5 题（27 小问） · 答案没有 · <code>ELEC2100/files/HW3.pdf</code></li>
+<li><strong>T10 tutorial slides</strong>：15 题 · 答案有 · <code>ELEC2100/files/T10.pdf</code></li>
+<li><strong>T11 tutorial slides</strong>：8 题 · 答案有 · <code>ELEC2100/files/T11.pdf</code></li>
+<li><strong>T12 tutorial slides</strong>：11 题 · 答案有 · <code>ELEC2100/files/T12.pdf</code></li>
+<li><strong>T13 tutorial slides</strong>：10 题 · 答案有 · <code>ELEC2100/files/T13.pdf</code></li>
+<li><strong>Lab 4 report</strong>：2 题（14 小问） · 答案有 · <code>ELEC2100/files/Lab4_21151084.pdf</code></li>
+</ul>
+<h3>范围待核（约 5 题）</h3>
+<ul>
+<li><strong>HW2</strong>：5 题（37 小问） · 答案有 · <code>ELEC2100/files/HW2.pdf</code></li>
+</ul>
+<h3>考过的部分（约 129 题）</h3>
+<ul>
+<li><strong>HW1</strong>：7 题（27 小问） · 答案有 · <code>ELEC2100/files/HW1.pdf</code></li>
+<li><strong>T01 tutorial slides</strong>：11 题 · 答案有 · <code>ELEC2100/files/T01.pdf</code></li>
+<li><strong>T02 tutorial slides</strong>：15 题 · 答案有 · <code>ELEC2100/files/T02.pdf</code></li>
+<li><strong>T03 tutorial slides</strong>：23 题 · 答案有 · <code>ELEC2100/files/T03.pdf</code></li>
+<li><strong>T04 tutorial slides</strong>：12 题 · 答案有 · <code>ELEC2100/files/T04.pdf</code></li>
+<li><strong>T05 tutorial slides</strong>：9 题 · 答案有 · <code>ELEC2100/files/T05.pdf</code></li>
+<li><strong>T06 tutorial slides</strong>：9 题 · 答案有 · <code>ELEC2100/files/T06.pdf</code></li>
+<li><strong>T07 tutorial slides</strong>：11 题 · 答案有 · <code>ELEC2100/files/T07.pdf</code></li>
+<li><strong>T08 tutorial slides</strong>：19 题 · 答案有 · <code>ELEC2100/files/T08.pdf</code></li>
+<li><strong>T09 tutorial slides</strong>：11 题 · 答案有 · <code>ELEC2100/files/T09.pdf</code></li>
+<li><strong>Lab 3 report</strong>：2 题（14 小问） · 答案有 · <code>ELEC2100/files/Lab3_21151084.pdf</code></li>
+</ul>
+<h2>往年卷</h2>
+<p>往年卷站（petergao.cc/ustpastpaper）上这门课列了 4 份，本地有 4 份，在 <code>ELEC2100/pastpaper/</code>。出卷人和范围每年不同，做之前先对一下上面的章节表。题数和有没有答案是按提取出的文字判断的。</p>
+<ul>
+<li><strong>2020 Spring final</strong>：7 页 · — 大题 · 答案不确定 · <code>ELEC2100/pastpaper/(ELEC2100)[2020](s)final~….pdf</code> · 文字层乱码，题数没数出来</li>
+<li><strong>2013 Summer final</strong>：4 页 · 3 大题 · 答案没有 · <code>ELEC2100/pastpaper/(ELEC2100)[2013](sum)final~….pdf</code></li>
+<li><strong>2026 Spring quiz</strong>：5 页 · 5 大题 · 答案没有 · <code>ELEC2100/pastpaper/(ELEC2100)[2026](s)quiz~….pdf</code> · 其实是 2026 春的 HW2，不是 quiz</li>
+<li><strong>2013 Summer midterm</strong>：3 页 · 4 大题 · 答案没有 · <code>ELEC2100/pastpaper/(ELEC2100)[2013](sum)midterm~….pdf</code></li>
+</ul>
+<h2>怎么用</h2>
+<ul>
+<li>HW3 和 T12–T13 是 Laplace 的主要题源，T10–T11 是调制、采样、DFT。</li>
+<li>两份往年 final 都没有答案，做完对着变换表和提纲自查。</li>
+<li>落后时先砍：Ch1–3 回顾只做题不重读课件。</li>
+</ul>

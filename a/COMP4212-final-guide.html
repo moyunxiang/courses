@@ -1,0 +1,94 @@
+<h2>考试信息</h2>
+<ul>
+<li><strong>12/7（一）16:30–19:30，LG4 Multi-purpose Room（Lift 6）</strong>，占总评 50%（ARO 时间表）</li>
+<li>范围：<strong>Lec1.1–4.4，不含 Lec4.2</strong>（12/2 公告「Final Exam Coverage and Format」；和 11/22 公告说的两份 clean slides 一致）</li>
+<li>期中那部分的分数取期中和期末（换算后）的较高分（10/15 公告）</li>
+<li><strong>闭卷，不能带 reference sheet</strong>；标准考试时长 <strong>2 小时</strong>（ARO 排的时段是 16:30–19:30）（12/2 公告）</li>
+<li>题型：<strong>选择、判断、填空，加计算、证明、写伪代码</strong>（12/2 公告）。计算器没说</li>
+<li><strong>只考 clean 版课件</strong>（11/22 公告：clean 版就是考试范围版）。原版里标 (*) 的页（Lec2.3 p35–37、Lec3.2 p31–34 SAC、Lec4.2 整讲）和 Hoeffding/UCB 推导、Modified PI、Expected SARSA、Deadly Triad 细节页、Rainbow、Inverse RL、uncertainty-aware MBRL、Online Planning、大部分课件例题都不在 clean 版里（12/5 逐页比对，见 <code>log.md</code>）。前半部分 clean 版是期中前 10/18 发的，假设期末沿用</li>
+<li>教授答疑：11/30 09:00–12:00、12/4 14:00–17:00，CYT-3003，不用预约（11/22 公告）</li>
+</ul>
+<h2>哪几天学</h2>
+<p>计划里这门课一共 <strong>15 小时</strong>。小时数是估的，没做完的挪到 12/7 晚上补。</p>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>做什么</th>
+<th>量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12/4（五）</td>
+<td>COMP4212 · lyc</td>
+<td>6 h</td>
+</tr>
+<tr>
+<td>12/5（六）</td>
+<td>COMP4212 · lyc</td>
+<td>6 h</td>
+</tr>
+<tr>
+<td>12/6（日）</td>
+<td>COMP4212 · lyc</td>
+<td>3 h</td>
+</tr>
+<tr>
+<td>12/7（一）</td>
+<td>Final 16:30–19:30 LG4 Multi-purpose Room</td>
+<td>考试</td>
+</tr>
+</tbody>
+</table>
+<h2>章节和内容</h2>
+<h3>没学（8）</h3>
+<ul>
+<li><strong>Lec2.4 Advanced Tricks for DQNs</strong>（55 页）：Experience Replay、Prioritized ER、Target Network 与 Double DQN、Dueling Network</li>
+<li><strong>Lec3.1 Policy Gradient</strong>（72 页）：Stochastic Policy 与 Policy Net、REINFORCE、Policy Gradient、Baseline、Off-Policy PG</li>
+<li><strong>Lec3.2 Actor Critic</strong>（44 页）：Actor-Critic、Advantage Actor-Critic (A2C)、Asynchronous 与 Soft Actor-Critic、Other Design Decisions</li>
+<li><strong>Lec3.3 Advanced Policy Gradient</strong>（44 页）：Motivation、Natural Policy Gradients、TRPO、PPO</li>
+<li><strong>Lec3.4 Continuous Controls</strong>（34 页）：Discrete vs. Continuous Control、Deterministic PG (DPG)、DPG Theorem、DDPG、TD3</li>
+<li><strong>Lec4.1 Imitation Learning</strong>（35 页）：Overview、Behavior Cloning、DAgger、Inverse RL</li>
+<li><strong>Lec4.3 Model-based RL (Optimal Control and Planning)</strong>（55 页）：Optimal Control and Planning、Open-Loop Planning、Monte Carlo Tree Search、MCTS for GO</li>
+<li><strong>Lec4.4 Model-based RL (2)</strong>（44 页）：MBRL Overview、Dyna-Q、Neural Network Dynamics、uncertainty-aware models、MPC、Model-based RL via Policy Gradient、short rollouts</li>
+</ul>
+<h3>不在 clean 版里（1）</h3>
+<ul>
+<li><strong>Lec4.2 Offline RL with Diffusion Models (*)</strong>（76 页）：Overview、Diffusion Models Background(VAE、forward/reverse process)、Diffusion Q-Learning</li>
+</ul>
+<h3>考过（7）</h3>
+<ul>
+<li><strong>1.1 Course and RL Introduction</strong>：RL 是什么：通过交互学会行动；Agent、environment、state、reward；Markov 假设；Policy、value function、model <a href="#/a/COMP4212-n-l1-1">讲义提纲</a></li>
+<li><strong>1.2 Multi-armed Bandit</strong>：MAB 问题：Bernoulli / Gaussian bandit；Action-value 的增量估计；regret；固定探索期 + greedy、ε-greedy <a href="#/a/COMP4212-n-l1-2">讲义提纲</a></li>
+<li><strong>1.3 Markov Decision Processes</strong>：Markov process，状态转移矩阵；MRP：return、折扣 γ、value function、Bellman 方程；MDP：policy、Vπ、Qπ、Bellman expectation equation <a href="#/a/COMP4212-n-l1-3">讲义提纲</a></li>
+<li><strong>1.4 Planning by Dynamic Programming</strong>：Policy evaluation（迭代应用 Bellman 方程）；Policy iteration；Value iteration <a href="#/a/COMP4212-n-l1-4">讲义提纲</a></li>
+<li><strong>2.1 Model-free Prediction</strong>：Monte-Carlo：first-visit / every-visit，增量更新；TD(0)：bootstrapping；MC vs TD（bias / variance、certainty equivalence） <a href="#/a/COMP4212-n-l2-1">讲义提纲</a></li>
+<li><strong>2.2 Model-free Control</strong>：On-policy MC control：ε-greedy、GLIE；Off-policy MC：importance sampling；SARSA（on-policy TD） <a href="#/a/COMP4212-n-l2-2">讲义提纲</a></li>
+<li><strong>2.3 Value Function Approximation</strong>：为什么要函数近似；tabular / linear / 神经网络；RL 数据非 i.i.d.、target 不平稳；Linear VFA：更新 = 步长 × 误差 × 特征；MC / TD(0) / TD(λ) 的 target；Semi-gradient TD：忽略 target 对 w 的依赖；action-in vs action-out <a href="#/a/COMP4212-n-l2-3">讲义提纲</a></li>
+</ul>
+<p>公式、题型模板和易错点在 <a href="#/a/COMP4212-final">期末提纲</a>（部分内容写得早，以上表的范围为准）。</p>
+<h2>题源和题量</h2>
+<p>不算往年卷站的卷子，本地一共约 <strong>285 题</strong>。题数是按题面里的大题编号数的，选择题每道算一题，tutorial 和 slides 按例题数；重复的文件不重复计。路径相对课程档案根目录。</p>
+<h3>新内容（约 2 题）</h3>
+<ul>
+<li><strong>HW3 (policy gradient, DDPG) template</strong>：2 题（5 小问） · 答案没有 · <code>COMP4212/files/assignment3.ipynb</code></li>
+</ul>
+<h3>范围待核（约 2 题）</h3>
+<ul>
+<li><strong>HW2 (Sarsa/Q-learning, DQN) template</strong>：2 题（7 小问） · 答案没有 · <code>COMP4212/files/assignment2.ipynb</code></li>
+</ul>
+<h3>考过的部分（约 281 题）</h3>
+<ul>
+<li><strong>HW1 (bandits, DP) template</strong>：2 题（7 小问） · 答案没有 · <code>COMP4212/files/assignment1.ipynb</code></li>
+<li><strong>Midterm review question bank (own, with answers)</strong>：239 题 · 答案有 · <code>COMP4212/review/midterm-questions.md</code></li>
+<li><strong>Mock midterm (own)</strong>：40 题（26 小问） · 答案有 · <code>COMP4212/review/mock-midterm.html</code></li>
+</ul>
+<h2>往年卷</h2>
+<p>往年卷站上没有这门课。</p>
+<h2>怎么用</h2>
+<ul>
+<li>没有往年卷。题型参照期中（<code>review/midterm-questions.md</code>）和 HW1–3。</li>
+<li>新内容按 clean 版看，原版 slides 只在看不懂时查。</li>
+<li>落后时先砍：Lec4.1、4.3、4.4 只记每个方法解决什么问题和一条核心公式。</li>
+</ul>

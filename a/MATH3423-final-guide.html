@@ -1,0 +1,105 @@
+<h2>考试信息</h2>
+<ul>
+<li><strong>12/12（六）12:30–14:30（2 小时），LT-A</strong>，占总评 80%，没有期中，不 curve（11/30 公告「Examination Coverage and Guidelines」）</li>
+<li><strong>座位是指定的</strong>：至少提前 10 分钟到考场查座位号，坐错算作弊（11/30 公告）</li>
+<li>范围：<strong>全部材料</strong>：讲义 [01]–[05]、手写笔记、tutorial notes、作业、R。<strong>不考写 R 代码，但要看得懂给出的 R 代码和输出</strong>（11/30 公告）。[05] 写明 left censoring 和 interval censoring 不考</li>
+<li><strong>闭卷，可带 1 张 A4 双面手写 cheat sheet</strong>（可以在 iPad 上手写再打印；打字或复制粘贴的要扣分；考完要交）、<strong>最多 2 个计算器</strong>、学生证。不能带自己的草稿纸，考场发，考完收（11/30 公告）</li>
+<li>开考 30 分钟后到结束前 15 分钟之间才能提前交卷；题型没说，看往年卷（<code>MATH3423/pastpaper/</code>）</li>
+<li><strong>记号</strong>：z_α、t_α(n−1) 等的下标一律指<strong>右尾面积</strong>；HW1 官方答案里的 z_0.985 写错了，应为 z_0.015（12/4 公告）</li>
+<li><strong>考场提供生存分析用的几种分布</strong>（Exponential、Gamma 等的 pdf、S(t)、h(t)、H(t)，见 <code>files/Distributions_MATH3423.pdf</code>）；<strong>normal、Poisson 等其他分布要自己准备</strong>，写进 cheat sheet（12/1 公告）</li>
+<li>缺考要在一周内填表申请 make-up 并附证明</li>
+</ul>
+<h2>哪几天学</h2>
+<p>计划里这门课一共 <strong>17.5 小时</strong>。小时数是估的，没做完的挪到 12/7 晚上补。</p>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>做什么</th>
+<th>量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12/3（四）</td>
+<td>MATH3423 HW3（明早 10:00 截止）</td>
+<td>1.5 h</td>
+</tr>
+<tr>
+<td>12/10（四）</td>
+<td>MATH3423</td>
+<td>6 h</td>
+</tr>
+<tr>
+<td>12/11（五）</td>
+<td>MATH3423</td>
+<td>7.5 h</td>
+</tr>
+<tr>
+<td>12/12（六）</td>
+<td>MATH3423</td>
+<td>2.5 h</td>
+</tr>
+<tr>
+<td>12/12（六）</td>
+<td>Final 12:30–14:30 LT-A（指定座位）</td>
+<td>考试</td>
+</tr>
+</tbody>
+</table>
+<h2>章节和内容</h2>
+<h3>没学（12）</h3>
+<ul>
+<li><strong>[01] Introduction Chapter 1: Introduction to Statistical Inference</strong>（4 页）：statistical inference 概念、parametric distributions、random sample 与联合分布、statistic/estimator/estimate</li>
+<li><strong>[02-01] Sample mean / variance Chapter 2 [01]: Theoretical Properties of Sample mean and Sample Variance</strong>（4 页）：正态样本的 X̄ 与 S² 的分布与独立性、multivariate normal、chi-square 的性质、t distribution 定义</li>
+<li><strong>[02-02] Large-n properties Chapter 2 [02]: Large-sample Properties of Sample mean and Sample Variance</strong>（6 页）：convergence in probability（Chebyshev/Markov）、convergence in distribution、CLT、Slutsky's lemma、delta method。<strong>手算</strong>：用 CLT 加 Slutsky 或 delta method 求渐近分布</li>
+<li><strong>[03] MLE with regular data Chapter 3: Maximum Likelihood</strong>（14 页）：Maximum Likelihood Estimation、approximate MLE in R、Fisher information、MLE 的大样本结果证明、渐近无偏/相合/渐近正态。<strong>手算</strong>：求 MLE（如 Binomial、正态）</li>
+<li><strong>[03] 补充 Order statistics Supplementary Note on Order Statistics</strong>（9 页）：order statistics 定义、X(i) 的 pdf、X(i) 与 X(j) 的联合 pdf 及证明</li>
+<li><strong>[04] Hypothesis testing Chapter 4: Hypothesis Testing</strong>（12 页）：null/alternative hypotheses、test errors、significance level、Likelihood Ratio Test、large-sample tests。<strong>手算</strong>：指数分布的似然比检验、大样本检验</li>
+<li><strong>[05] §1–5 Chapter 5: Estimation with irregular data, §1–5</strong>（1–7）：Survival data、survival data 的特点、censoring 类型、survival function、hazard 与 cumulative hazard</li>
+<li><strong>[05] §6–8 Chapter 5: Estimation with irregular data, §6–8</strong>（8–22）：Kaplan-Meier 估计、Nelson-Aalen 估计、cumulative hazard 估计、median 与 quantile 生存时间。<strong>手算</strong>：构造 KM/NA 估计表、估计 median 生存时间</li>
+<li><strong>[05] §9 Chapter 5: Estimation with irregular data, §9</strong>（23–32）：KM 估计量的 s.e.（Greenwood）、S(t) 的置信区间（含 log-log 变换）、NA 估计量的 s.e. 与置信区间。<strong>手算</strong>：求 Greenwood s.e. 与 95% 置信区间</li>
+<li><strong>[05] §10–11.1 Chapter 5: Estimation with irregular data, §10–11.1</strong>（33–45）：Exponential/Gamma/Weibull/Lognormal 的生存与 hazard 函数及均值方差、hazard plotting（作图估计参数）。<strong>手算</strong>：用 hazard plotting 估计参数</li>
+<li><strong>[05] §11.2 Chapter 5: Estimation with irregular data, §11.2</strong>（46–56）：censored data 的似然函数 l(θ)、Exponential/Weibull/Gamma/Lognormal 的 MLE、置信区间、R 求 MLE。<strong>手算</strong>：求 censored data 下指数分布的 MLE 与置信区间</li>
+<li><strong>[05] 补充一页 Estimation Methods with irregular data (Supplementary)</strong>（1 页）：R 的 lm 示例、large-sample LRT（Theorem 1：卡方 1 自由度，也适用于 censored MLE）</li>
+</ul>
+<p>公式、题型模板和易错点在 <a href="#/a/MATH3423-final">期末提纲</a>（部分内容写得早，以上表的范围为准）。</p>
+<h2>题源和题量</h2>
+<p>不算往年卷站的卷子，本地一共约 <strong>71 题</strong>。题数是按题面里的大题编号数的，选择题每道算一题，tutorial 和 slides 按例题数；重复的文件不重复计。路径相对课程档案根目录。</p>
+<h3>全范围（约 71 题）</h3>
+<ul>
+<li><strong>Assignment 1</strong>：5 题（2 小问） · 答案有 · <code>MATH3423/files/Assignment[01]_MATH3423.pdf</code></li>
+<li><strong>Assignment 2</strong>：4 题（4 小问） · 答案有 · <code>MATH3423/files/Assignment[02]_3423.pdf</code></li>
+<li><strong>Assignment 3</strong>：4 题（8 小问） · 答案没有 · <code>MATH3423/files/Assignment[03]_3423.pdf</code></li>
+<li><strong>Tutorial 1 (T1A)</strong>：6 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial1.pdf</code></li>
+<li><strong>Tutorial 2 (T1A)</strong>：6 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial2.pdf</code></li>
+<li><strong>Tutorial 3 (T1A)</strong>：6 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial3.pdf</code></li>
+<li><strong>Tutorial 4 (T1A)</strong>：7 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial4.pdf</code></li>
+<li><strong>Tutorial 5 (T1A)</strong>：5 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial5.pdf</code></li>
+<li><strong>Tutorial 6 (T1A)</strong>：5 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial6.pdf</code></li>
+<li><strong>Tutorial 7 (T1A)</strong>：3 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial7.pdf</code></li>
+<li><strong>Tutorial 8 (T1A)</strong>：5 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial8.pdf</code></li>
+<li><strong>Tutorial 9 (T1A)</strong>：3 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial9.pdf</code></li>
+<li><strong>Tutorial 10 (T1A)</strong>：5 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial10.pdf</code></li>
+<li><strong>Tutorial 11 (T1A)</strong>：4 题，和别的文件重复 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial11.pdf</code></li>
+<li><strong>Tutorial 12 (T1A)</strong>：7 题 · 答案有 · <code>MATH3423/files/Tutorial Materials/T1A/Math_3423_Tutorial12.pdf</code></li>
+</ul>
+<h2>往年卷</h2>
+<p>往年卷站（petergao.cc/ustpastpaper）上这门课列了 9 份，本地有 9 份，在 <code>MATH3423/pastpaper/</code>。出卷人和范围每年不同，做之前先对一下上面的章节表。题数和有没有答案是按提取出的文字判断的。</p>
+<ul>
+<li><strong>2015 Fall midterm</strong>：11 页 · 5 大题 · 答案有 · <code>MATH3423/pastpaper/(MATH3423)[2015](f)midterm~….pdf</code></li>
+<li><strong>2014 Fall midterm</strong>：6 页 · 3 大题 · 答案有 · <code>MATH3423/pastpaper/(MATH3423)[2014](f)midterm~….pdf</code> · 没有封面，年份没法核对</li>
+<li><strong>2013 Fall midterm</strong>：4 页 · 3 大题 · 答案有 · <code>MATH3423/pastpaper/(MATH3423)[2013](f)midterm~….pdf</code></li>
+<li><strong>2011 Fall midterm</strong>：7 页 · 3 大题 · 答案不确定 · <code>MATH3423/pastpaper/(MATH3423)[2011](f)midterm~….pdf</code> · 扫描件，年份没法核对</li>
+<li><strong>2020 Fall final</strong>：7 页 · 5 大题 · 答案没有 · <code>MATH3423/pastpaper/(MATH3423)[2020](f)final~….pdf</code> · 其实是 MATH3424 回归分析的卷子，不要做</li>
+<li><strong>2020 Spring final</strong>：5 页 · 4 大题 · 答案没有 · <code>MATH3423/pastpaper/(MATH3423)[2020](s)final~….pdf</code> · 其实是 MATH3424 回归分析的卷子，不要做</li>
+<li><strong>2018 Fall midterm</strong>：4 页 · 3 大题 · 答案没有 · <code>MATH3423/pastpaper/(MATH3423)[2018](f)midterm~….pdf</code> · 其实是 MATH3424 回归分析的卷子，不要做</li>
+<li><strong>2017 Fall midterm</strong>：3 页 · 2 大题 · 答案没有 · <code>MATH3423/pastpaper/(MATH3423)[2017](f)midterm~….pdf</code> · 其实是 MATH3424 回归分析的卷子，不要做</li>
+<li><strong>2016 Fall midterm</strong>：9 页 · 1 大题 · 答案没有 · <code>MATH3423/pastpaper/(MATH3423)[2016](f)midterm~….pdf</code> · 其实是 MATH3424 回归分析的卷子，不要做</li>
+</ul>
+<h2>怎么用</h2>
+<ul>
+<li>没有官方样题。HW1–2 有官方解（11/26），Tutorial 1–12 的 <code>_notes</code> 版带解答。</li>
+<li>往年卷站上标 MATH3423 的 9 份里只有 4 份是这门课的期中（2011、2013、2014、2015，后三份带答案），只覆盖前半学期；另外 5 份其实是 MATH3424，不要做。[05] survival 没有往年题，只能靠 Tutorial 11–12 和 HW3。</li>
+<li>落后时先砍：[03] 里用 R 求 MLE 的部分、Q-Q plot 的画图细节。</li>
+</ul>
