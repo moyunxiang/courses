@@ -1,0 +1,148 @@
+<h2>考试信息</h2>
+<ul>
+<li><strong>12/19（六）12:30–15:00，S H Ho Sports Hall</strong>，只用 2.5 小时，占总评 30%（课程官网）</li>
+<li>范围：<strong>Ch7–11、13、14、17</strong>（期中后的内容），建议也带 Ch6 资料，Ch6 和 Ch7 关系很大（12/4 公告「COMP3511 Final Exam Details」）。期末 Review 课件（36 页）列了 8 个主题：synchronization examples、deadlock 和 Banker's algorithm、contiguous allocation 和 paging、page replacement、thrashing 和 working-set、disk scheduling、file allocation、domain 和 access matrix</li>
+<li><strong>开卷开笔记，任何打印资料都能带</strong>；可能有 PA 相关题或用 lab 里讲过的 API 写代码的题，建议打印 lab notes（12/4 公告）</li>
+<li><strong>可以用电子计算器</strong>，其他电子设备都不行：手机平板不能当计算器，不能戴智能/AI 眼镜。答卷双面，<strong>自己带草稿纸</strong>。TA 提前发卷，不排座位（12/4 公告）</li>
+<li>开卷资料要提前打印：讲义（含 Ch6）、官方小结、lab notes、HW3–4 解答、S26 final 解答</li>
+</ul>
+<h2>哪几天学</h2>
+<p>计划里这门课一共 <strong>18 小时</strong>。小时数是估的，没做完的挪到 12/7 晚上补。</p>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>做什么</th>
+<th>量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12/3（四）</td>
+<td>COMP3511</td>
+<td>6 h</td>
+</tr>
+<tr>
+<td>12/7（一）</td>
+<td>COMP3511（晚上）</td>
+<td>2 h</td>
+</tr>
+<tr>
+<td>12/12（六）</td>
+<td>COMP3511</td>
+<td>4 h</td>
+</tr>
+<tr>
+<td>12/18（五）</td>
+<td>COMP3511</td>
+<td>3.5 h</td>
+</tr>
+<tr>
+<td>12/19（六）</td>
+<td>COMP3511</td>
+<td>2.5 h</td>
+</tr>
+<tr>
+<td>12/19（六）</td>
+<td>Final 12:30–15:00 S H Ho Sports Hall</td>
+<td>考试</td>
+</tr>
+</tbody>
+</table>
+<h2>章节和内容</h2>
+<h3>没学（8）</h3>
+<ul>
+<li><strong>Ch7 Chapter 7: Synchronization (Synchronization Examples)</strong>（20 页）：Bounded-Buffer problem、Readers-Writers problem 及变体、Solaris/Windows/Linux 同步、atomic variables、POSIX mutex 与 condition variable。<strong>手算</strong>：semaphore 解 Bounded-Buffer/Readers-Writers</li>
+<li><strong>Ch8 Chapter 8: Deadlocks</strong>（40 页）：deadlock 四条件、resource-allocation graph、prevention、avoidance(safe state、Banker's)、detection、recovery。<strong>手算</strong>：Banker's algorithm 安全序列与 request 检查、resource-allocation graph 判死锁、detection algorithm</li>
+<li><strong>Ch9 Chapter 9: Main Memory (Memory Management Strategies)</strong>（57 页）：address binding 与 MMU、contiguous allocation 与 fragmentation、segmentation、paging 与 TLB、hierarchical/hashed page table。<strong>手算</strong>：segmentation/paging 地址转换、TLB effective access time、two-level page table</li>
+<li><strong>Ch10 Chapter 10: Virtual Memory</strong>（57 页）：demand paging 与 page fault、copy-on-write、page replacement(FIFO/OPT/LRU/clock)、frame allocation、thrashing 与 working-set、page-fault frequency。<strong>手算</strong>：demand paging effective access time、FIFO/OPT/LRU 数 page fault(Belady's anomaly)、working-set</li>
+<li><strong>Ch11 Chapter 11: Mass-Storage Systems</strong>（27 页）：HDD 与 SSD、disk 性能、disk scheduling(FCFS/SSTF/SCAN/LOOK/C-SCAN/C-LOOK)、RAID。<strong>手算</strong>：各 disk scheduling 算法磁头移动总距离</li>
+<li><strong>Ch13 Chapter 13: File System Interface</strong>（33 页）：file 概念/属性/操作、access methods、directory structure、file system mounting、file sharing、protection</li>
+<li><strong>Ch14 Chapter 14: Implementing File Systems</strong>（32 页）：file-system 分层与结构、FCB、directory implementation、contiguous/linked/FAT/indexed allocation、UNIX combined scheme、free-space management。<strong>手算</strong>：indexed/UNIX combined scheme 最大文件大小、各 allocation 方法访问块数</li>
+<li><strong>Ch17 Chapter 17: Protection</strong>（26 页）：protection goals 与 principles、protection rings、domain of protection、access matrix(copy/owner rights)、access matrix implementation。<strong>手算</strong>：access matrix 权限判断与 copy/owner 规则</li>
+</ul>
+<h3>官方复习（1）</h3>
+<ul>
+<li><strong>期末 Review 课件 Fall 2026 - Review</strong>（36 页）：Synchronization、Deadlock 与 Banker's、Contiguous Allocation 与 Paging、Page Replacement、Thrashing 与 Working-set、Disk Scheduling、File Allocation、Domain 与 access matrix。<strong>手算</strong>：Banker's safety algorithm、paging/TLB、FIFO/OPT/LRU page fault、disk scheduling、UNIX inode 大小</li>
+</ul>
+<h3>考过（6）</h3>
+<ul>
+<li><strong>Ch1 Introduction</strong>：OS 是什么：资源管理者 + 控制程序；计算机系统组织：von Neumann、I/O、中断；存储层次与 caching（locality） <a href="#/a/COMP3511-n-ch1">讲义提纲</a></li>
+<li><strong>Ch2 Operating-System Structures</strong>：OS 服务；CLI / GUI / 触屏界面；System call、API、参数传递（寄存器 / 表 / 栈）、system call 类型；Linker 和 loader <a href="#/a/COMP3511-n-ch2">讲义提纲</a></li>
+<li><strong>Ch3 Processes</strong>：进程的内存布局、进程状态、PCB；进程调度：队列、调度器、context switch；中断、DMA、dual mode（user / kernel） <a href="#/a/COMP3511-n-ch3">讲义提纲</a></li>
+<li><strong>Ch4 Threads &amp; Concurrency</strong>：多线程的好处；concurrency vs parallelism；Amdahl's Law；User thread vs kernel thread；many-to-one / one-to-one / many-to-many / two-level <a href="#/a/COMP3511-n-ch4">讲义提纲</a></li>
+<li><strong>Ch5 CPU Scheduling</strong>：CPU–I/O burst、CPU scheduler、dispatcher；调度指标（utilization、throughput、turnaround / waiting / response time）；FCFS、Round Robin（time quantum 与 context switch 开销）；SJF / SRTF；用 exponential averaging 预测下一次 CPU burst</li>
+<li><strong>Ch6 Synchronization Tools</strong>：Producer-consumer 例子里的 race condition；Critical-section problem：mutual exclusion、progress、bounded waiting；硬件支持：test-and-set、compare-and-swap；atomic variables</li>
+</ul>
+<p>公式、题型模板和易错点在 <a href="#/a/COMP3511-final">期末提纲</a>（部分内容写得早，以上表的范围为准）。</p>
+<h2>题源和题量</h2>
+<p>不算往年卷站的卷子，本地一共约 <strong>150 题</strong>。题数是按题面里的大题编号数的，选择题每道算一题，tutorial 和 slides 按例题数；重复的文件不重复计。路径相对课程档案根目录。</p>
+<h3>新内容（约 62 题）</h3>
+<ul>
+<li><strong>HW4 (memory, VM, disk, file system)</strong>：20 题（22 小问） · 答案有 · <code>COMP3511/site/hw4/comp3511_f2026_hw4.pdf</code></li>
+<li><strong>S26 final paper</strong>：32 题（32 小问） · 答案有 · <code>COMP3511/site/pastexams/comp3511_s2026_final_questions.pdf</code></li>
+<li><strong>Lab 9 review slides (worked examples)</strong>：10 题（9 小问） · 答案有 · <code>COMP3511/site/labs/lab09.pptx</code></li>
+</ul>
+<h3>范围待核（约 16 题）</h3>
+<ul>
+<li><strong>HW3 (synchronisation, deadlock)</strong>：16 题（16 小问） · 答案有 · <code>COMP3511/site/hw3/comp3511_f2026_hw3.pdf</code></li>
+</ul>
+<h3>考过的部分（约 72 题）</h3>
+<ul>
+<li><strong>HW1 (OS intro, syscalls, fork, pipes)</strong>：18 题（9 小问） · 答案有 · <code>COMP3511/site/hw1/comp3511_f2026_hw1.pdf</code></li>
+<li><strong>HW2 (threads, signals, CPU scheduling)</strong>：18 题（6 小问） · 答案有 · <code>COMP3511/site/hw2/comp3511_f2026_hw2.pdf</code></li>
+<li><strong>S26 midterm paper</strong>：36 题（16 小问） · 答案有 · <code>COMP3511/site/pastexams/comp3511_s2026_midterm_questions.pdf</code></li>
+</ul>
+<h2>往年卷</h2>
+<p>往年卷站（petergao.cc/ustpastpaper）上这门课列了 43 份，本地有 43 份，在 <code>COMP3511/pastpaper/</code>。出卷人和范围每年不同，做之前先对一下上面的章节表。题数和有没有答案是按提取出的文字判断的。</p>
+<ul>
+<li><strong>2025 Spring final</strong>：23 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2025](s)final~….pdf</code></li>
+<li><strong>2025 Spring final</strong>：21 页 · 4 大题 · 答案没有 · <code>COMP3511/pastpaper/(COMP3511)[2025](s)final~….pdf</code></li>
+<li><strong>2024 Fall final</strong>：23 页 · 5 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2024](f)final~….pdf</code></li>
+<li><strong>2024 Spring final</strong>：20 页 · 5 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2024](s)final~….pdf</code></li>
+<li><strong>2023 Fall final</strong>：19 页 · 5 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2023](f)final~….pdf</code></li>
+<li><strong>2023 Spring final</strong>：18 页 · 4 大题 · 答案没有 · <code>COMP3511/pastpaper/(COMP3511)[2023](s)final~….pdf</code></li>
+<li><strong>2022 Spring final</strong>：18 页 · 4 大题 · 答案没有 · <code>COMP3511/pastpaper/(COMP3511)[2022](s)final~….pdf</code></li>
+<li><strong>2021 Fall final</strong>：17 页 · 5 大题 · 答案没有 · <code>COMP3511/pastpaper/(COMP3511)[2021](f)final~….pdf</code></li>
+<li><strong>2021 Spring final</strong>：14 页 · — 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2021](s)final~….pdf</code></li>
+<li><strong>2020 Fall final</strong>：13 页 · 7 大题 · 答案没有 · <code>COMP3511/pastpaper/(COMP3511)[2020](f)final~….pdf</code></li>
+<li><strong>2019 Fall final</strong>：14 页 · 7 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2019](f)final~….pdf</code></li>
+<li><strong>2017 Fall final</strong>：16 页 · 7 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2017](f)final~….pdf</code></li>
+<li><strong>2017 Spring final</strong>：11 页 · 6 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2017](s)final~….pdf</code></li>
+<li><strong>2016 Fall final</strong>：11 页 · 5 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2016](f)final~….pdf</code></li>
+<li><strong>2015 Spring final</strong>：12 页 · 6 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2015](s)final~….pdf</code></li>
+<li><strong>2014 Fall final</strong>：13 页 · 5 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2014](f)final~….pdf</code></li>
+<li><strong>2013 Fall final</strong>：11 页 · — 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2013](f)final~….pdf</code></li>
+<li><strong>2025 Spring midterm</strong>：20 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2025](s)midterm~….pdf</code></li>
+<li><strong>2025 Spring midterm</strong>：16 页 · 4 大题 · 答案没有 · <code>COMP3511/pastpaper/(COMP3511)[2025](s)midterm~….pdf</code></li>
+<li><strong>2024 Spring midterm</strong>：17 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2024](s)midterm~….pdf</code></li>
+<li><strong>2023 Fall midterm</strong>：16 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2023](f)midterm~….pdf</code></li>
+<li><strong>2023 Spring midterm</strong>：21 页 · 4 大题 · 答案没有 · <code>COMP3511/pastpaper/(COMP3511)[2023](s)midterm~….pdf</code></li>
+<li><strong>2023 Spring midterm</strong>：16 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2023](s)midterm~….pdf</code> · 站上标成 midterm，封面其实是 final 的答案</li>
+<li><strong>2023 Spring midterm</strong>：27 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2023](s)midterm~….pdf</code></li>
+<li><strong>2022 Fall midterm</strong>：15 页 · — 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2022](f)midterm~….pdf</code></li>
+<li><strong>2022 Spring midterm</strong>：19 页 · — 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2022](s)midterm~….pdf</code></li>
+<li><strong>2022 Spring midterm</strong>：17 页 · — 大题 · 答案没有 · <code>COMP3511/pastpaper/(COMP3511)[2022](s)midterm~….pdf</code></li>
+<li><strong>2021 Fall midterm</strong>：18 页 · — 大题 · 答案没有 · <code>COMP3511/pastpaper/(COMP3511)[2021](f)midterm~….pdf</code></li>
+<li><strong>2021 Spring midterm</strong>：13 页 · — 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2021](s)midterm~….pdf</code></li>
+<li><strong>2020 Fall midterm</strong>：9 页 · — 大题 · 答案没有 · <code>COMP3511/pastpaper/(COMP3511)[2020](f)midterm~….pdf</code> · 只有 Part B，线上考</li>
+<li><strong>2020 Fall midterm</strong>：12 页 · — 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2020](f)midterm~….pdf</code></li>
+<li><strong>2019 Fall midterm</strong>：9 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2019](f)midterm~….pdf</code></li>
+<li><strong>2018 Fall midterm</strong>：12 页 · 5 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2018](f)midterm~….pdf</code></li>
+<li><strong>2018 Spring midterm</strong>：11 页 · 5 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2018](s)midterm~….pdf</code></li>
+<li><strong>2018 Spring quiz</strong>：12 页 · 6 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2018](s)quiz~….pdf</code> · 站上标成 quiz，封面其实是 2018 春 final 的答案</li>
+<li><strong>2017 Fall midterm</strong>：12 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2017](f)midterm~….pdf</code></li>
+<li><strong>2017 Spring midterm</strong>：10 页 · 5 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2017](s)midterm~….pdf</code></li>
+<li><strong>2017 Spring midterm</strong>：10 页 · 5 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2017](s)midterm~….pdf</code> · 和另一份 2017 春 midterm 答案是同一场考试</li>
+<li><strong>2016 Fall midterm</strong>：12 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2016](f)midterm~….pdf</code></li>
+<li><strong>2015 Spring midterm</strong>：9 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2015](s)midterm~….pdf</code></li>
+<li><strong>2014 Fall midterm</strong>：9 页 · 4 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2014](f)midterm~….pdf</code></li>
+<li><strong>2014 Spring midterm</strong>：10 页 · 7 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2014](s)midterm~….pdf</code></li>
+<li><strong>2012 Fall midterm</strong>：10 页 · 6 大题 · 答案有 · <code>COMP3511/pastpaper/(COMP3511)[2012](f)midterm~….pdf</code></li>
+</ul>
+<h2>怎么用</h2>
+<ul>
+<li>S26 final（带解答）和 HW3–4 是最接近的题。Lab 9 的课件有 virtual memory、disk、file system 的例题。</li>
+<li>往年卷站上的 43 份（2012–2025）全部下了：按封面算是 17 场 final（19 份文件，2020 秋、2021 秋、2022 春三场没有答案）和 24 份 midterm。开卷考，做 2–3 份近年的 final 熟悉题型就够，2019 年以前的只在想多练某一类题时翻。</li>
+<li>落后时先砍：Ch13、14、17 只看官方小结。</li>
+</ul>
